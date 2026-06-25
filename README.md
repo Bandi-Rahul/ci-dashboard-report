@@ -1,5 +1,7 @@
 # CI Dashboard Report
 
+[![CI](https://github.com/Bandi-Rahul/ci-dashboard-report/actions/workflows/ci.yml/badge.svg)](https://github.com/Bandi-Rahul/ci-dashboard-report/actions/workflows/ci.yml)
+
 A small tool that takes per-product CI build/test stats and rolls them up into
 a single **sortable HTML report** — so you can skim the state of every product
 in one place instead of opening a dozen dashboards.
