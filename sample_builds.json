@@ -1,0 +1,7 @@
+[
+  { "product": "Alpha",   "version": "1.0", "review_queue": 3,  "paused_systems": 0, "latest_build": 482, "last_run": 482 },
+  { "product": "Beta",    "version": "2.1", "review_queue": 0,  "paused_systems": 2, "latest_build": 197, "last_run": 181 },
+  { "product": "Gamma",   "version": "1.4", "review_queue": 7,  "paused_systems": 1, "latest_build": 905, "last_run": 903 },
+  { "product": "Delta",   "version": "3.0", "review_queue": 1,  "paused_systems": 0, "latest_build": 56,  "last_run": 40  },
+  { "product": "Epsilon", "version": "0.9", "review_queue": 12, "paused_systems": 4, "latest_build": 1330, "last_run": 1329 }
+]
